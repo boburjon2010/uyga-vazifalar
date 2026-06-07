@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 60%;
+    height: 1000px;
+    border: 1px solid black;
+    margin:  50px auto;
+    display: flex;
+}
+
+.child {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border: 1px solid green;
+
+}
